@@ -1,4 +1,9 @@
 package com.example.event;
 
-public class DomainEvent {
+import java.time.LocalDateTime;
+
+public interface DomainEvent {
+    String getAggregateId();
+
+    LocalDateTime getCreatedAt();
 }
